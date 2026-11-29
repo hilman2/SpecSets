@@ -1,0 +1,13 @@
+## Interface: 16001
+## Title: Spec Sets
+## Notes: Equips an equipment set when you switch your talent spec.
+## Notes-deDE: Legt ein Ausrüstungsset an, wenn du die Skillung wechselst.
+## Author: Manuel Hilgert
+## Version: 0.1.0
+## IconTexture: Interface\AddOns\SpecSets\icon.tga
+## SavedVariablesPerCharacter: SpecSetsCharDB
+## AddonCompartmentFunc: SpecSets_OpenSettings
+
+Locales.lua
+Core.lua
+Settings.lua
